@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Yadullah's Custom Homepage",
+  "version": "0.2.5",
+  "description": "Minimal focused new tab: centered clock + weather, bottom-centered To-Do & RSS panels.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https: https://api.openweathermap.org https://ipapi.co https://ipinfo.io;"
+  }
+}
