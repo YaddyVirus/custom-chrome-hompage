@@ -1,4 +1,4 @@
-# Yadullah's Custom Homepage (Aesthetic New Tab)
+# Yadullah's Custom Homepage
 
 A minimal, focused new-tab replacement that puts a large centered clock and date up front, shows fixed-location weather (New Delhi), and includes a bottom-centered panel with a To‑Do list and an RSS reader (default feed: https://www.makeuseof.com/feed/). The extension is designed to run as a Chrome extension (manifest v3) and ships with a small JS app that fetches and renders RSS items (with thumbnail, title, author and publish date) and provides a simple to‑do UI.
 
