@@ -87,11 +87,3 @@ Publishing
 Support & customization
 - Want the clock positioned differently, or AM/PM styling changed? I can tweak `style.css` values (top offset / font sizes).
 - Want a private proxy snippet (Cloudflare Worker) instead of AllOrigins? I can provide a short Worker script you can deploy.
-
----
-
-I've created this README.md file with installation, configuration, CSP and CORS guidance, and development notes tailored to the extension files you asked me to prepare. If you'd like, I can also:
-- produce a ready-to-copy `README.md` as a file in the repo (I already did — above),
-- generate a minimal `LICENSE` and `.gitignore` for the repo,
-- or produce a small Cloudflare Worker proxy script and instructions to deploy it (recommended if you don't want to rely on a public proxy).
-Which of those would you like next?# custom-chrome-hompage
